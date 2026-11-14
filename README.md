@@ -11,13 +11,19 @@
 
 <h2 align="left">🌐 About Me </h2>
 <h3>
-  <p>
-  Currently, I am a <strong>Pre-Doctoral Fellow</strong> in the 
-  <a href="https://www.csa.iisc.ac.in/sparks-programme/" target="_blank" rel="noopener noreferrer">SPARKS Program</a>
-  at the <a href="https://www.iisc.ac.in/" target="_blank" rel="noopener noreferrer">Indian Institute of Science (IISc)</a>,
-  working under <a href="https://eecs.iisc.ac.in/people/sanjit-chatterjee/" target="_blank" rel="noopener noreferrer">Prof. Sanjit Chatterjee</a>
-  on developing a Quantum-Safe Hybrid TLS Protocol that combines classical and post-quantum cryptographic primitives for enhanced security.
-</p> <br>
+
+<p>Currently, I am an <b>Applied Cryptography Engineer</b> at <a href="https://www.samgnya.in" target="_blank" rel="noopener noreferrer">Samgnya</a>, 
+              <a href="https://www.iitm.ac.in" target="_blank" rel="noopener noreferrer">IIT Madras</a>, one of the T-Hubs under the <a href="https://dst.gov.in/national-quantum-mission-nqm" target="_blank"
+        rel="noopener noreferrer">National Quantum Mission</a>. My work centers on integrating <a href="https://csrc.nist.gov/projects/post-quantum-cryptography" target="_blank" 
+       rel="noopener noreferrer">NIST-standardized post-quantum cryptography</a> into <b>secure network communication</b>, designing the <b>cryptographic and protocol-level 
+         architecture</b>, and benchmarking performance to keep encrypted links fast and quantum-resistant for high-throughput use cases.</p> <br>
+
+<p>Previously, I was a <b>Pre-Doctoral Fellow</b> in the <a href="https://www.csa.iisc.ac.in/sparks-programme/" target="_blank" rel="noopener noreferrer">SPARKS 
+             Program</a> at the <a href="https://iisc.ac.in/" target="_blank" rel="noopener noreferrer">Indian Institute of Science (IISc)</a>, working under 
+             <a href="https://eecs.iisc.ac.in/people/sanjit-chatterjee/" target="_blank" rel="noopener noreferrer">Prof. Sanjit Chatterjee</a>. I worked at the intersection 
+             of <b>cryptography, protocol design, and post-quantum security</b>. My research centered on building a <b>Quantum-Safe Hybrid TLS Protocol</b>. The goal was 
+             to combine classical and quantum-safe cryptographic primitives in a way that preserved compatibility with existing internet infrastructure while improving 
+             resilience against future adversaries equipped with quantum computing capabilities.</p> <br>
     
  </h3>
 
