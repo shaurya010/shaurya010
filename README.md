@@ -12,7 +12,7 @@
 <h2 align="left">🌐 About Me </h2>
 <h3>
 
-<p>Currently, I am working in <b>Applied Cryptography Engineer</b> at <a href="https://www.samgnya.in" target="_blank" rel="noopener noreferrer">Samgnya</a>, 
+<p>Currently, I am working in <i>Applied Cryptography Engineer</i> at <a href="https://www.samgnya.in" target="_blank" rel="noopener noreferrer">Samgnya</a>, 
               <a href="https://www.iitm.ac.in" target="_blank" rel="noopener noreferrer">IIT Madras</a>, one of the T-Hubs under the <a href="https://dst.gov.in/national-quantum-mission-nqm" target="_blank"
         rel="noopener noreferrer">National Quantum Mission</a>. My work centers on integrating <a href="https://csrc.nist.gov/projects/post-quantum-cryptography" target="_blank" 
        rel="noopener noreferrer">NIST-standardized post-quantum cryptography</a> into <b>secure network communication</b>, designing the <b>cryptographic and protocol-level 
